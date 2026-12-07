@@ -1,6 +1,6 @@
 format-version: 1.2
-data-version: 2.9
-date: 07:12:2026 05:53
+data-version: 2.10
+date: 07:12:2026 05:54
 saved-by: biogrid_team
 default-namespace: biogrid_ontologies
 synonymtypedef: abbreviation "Abbreviated Representation of the Term" EXACT
@@ -8,118 +8,142 @@ synonymtypedef: abbreviation "Abbreviated Representation of the Term" EXACT
 [Term]
 id: BIOGRID_MOD:0000001
 name: Post-Translational Modification
+def: "A covalent change made to a protein after its synthesis, such as the addition or removal of a chemical group, lipid, sugar or small protein, or the cleavage of its polypeptide chain." []
 
 [Term]
 id: BIOGRID_MOD:0000002
 name: Phosphorylation
+def: "The addition of a phosphate group to an amino acid residue of a protein, most often serine, threonine or tyrosine, usually catalysed by a protein kinase." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000003
 name: Ubiquitination
+def: "The covalent attachment of ubiquitin, or a chain of ubiquitin molecules, to a protein, usually to a lysine residue, by the sequential action of E1 activating, E2 conjugating and E3 ligase enzymes." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000004
 name: Sumoylation
+def: "The covalent attachment of a small ubiquitin-like modifier (SUMO) protein to a lysine residue of a target protein." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000005
 name: Dephosphorylation
+def: "The removal of a phosphate group from an amino acid residue of a protein, usually catalysed by a protein phosphatase." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000006
 name: Methylation
+def: "The addition of a methyl group to an amino acid residue of a protein, most often lysine or arginine, usually catalysed by a protein methyltransferase." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000007
 name: Prenylation
+def: "The covalent attachment of a prenyl lipid, a farnesyl or geranylgeranyl group, to a cysteine residue at or near the C-terminus of a protein." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000008
 name: Acetylation
+def: "The addition of an acetyl group to a protein, either to the side chain of a lysine residue or to its N-terminal amino group, usually catalysed by an acetyltransferase." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000009
 name: Deubiquitination
+def: "The removal of ubiquitin from a protein, or the trimming of a ubiquitin chain, catalysed by a deubiquitinating enzyme (DUB)." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000010
 name: Proteolytic Processing
+def: "The cleavage of one or more peptide bonds in a protein by a protease, for example to remove a signal peptide or prodomain, activate an enzyme or release a functional fragment." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000011
 name: Glycosylation
+def: "The covalent attachment of a carbohydrate (glycan) to a protein, usually to the side chain of an asparagine (N-linked) or a serine or threonine (O-linked) residue." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000012
 name: Nedd(Rub1)ylation
+def: "The covalent attachment of the ubiquitin-like protein NEDD8, known as Rub1 in Saccharomyces cerevisiae, to a lysine residue of a target protein, most notably a cullin." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000013
 name: Deacetylation
+def: "The removal of an acetyl group from a lysine residue of a protein, catalysed by a deacetylase such as a histone deacetylase (HDAC) or a sirtuin." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000014
 name: No Modification
+def: "No post-translational modification is involved in, or recorded for, the curated interaction." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000015
 name: Demethylation
+def: "The removal of a methyl group from an amino acid residue of a protein, most often lysine or arginine, catalysed by a demethylase." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000016
 name: Ribosylation
+def: "The covalent attachment of one or more ADP-ribose units to a protein (mono- or poly-ADP-ribosylation), catalysed by ADP-ribosyltransferases such as the PARP family." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000017
 name: Desumoylation
+def: "The removal of SUMO from a target protein, catalysed by a SUMO-specific protease." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000018
 name: Deneddylation
+def: "The removal of NEDD8 from a target protein, for example by the COP9 signalosome or the NEDD8-specific protease NEDP1 (DEN1)." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000019
 name: FAT10ylation
+def: "The covalent attachment of the ubiquitin-like protein FAT10 (UBD) to a target protein, which can target it for degradation by the proteasome." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000020
 name: ISGylation
+def: "The covalent attachment of the interferon-stimulated ubiquitin-like protein ISG15 to a lysine residue of a target protein." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000021
 name: Neddylation
+def: "The covalent attachment of the ubiquitin-like protein NEDD8 to a lysine residue of a target protein, most notably the cullin subunits of cullin-RING ubiquitin ligases." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000022
 name: Ufmylation
+def: "The covalent attachment of ubiquitin-fold modifier 1 (UFM1) to a lysine residue of a target protein by the E1 UBA5, the E2 UFC1 and the E3 UFL1." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000023
 name: ATG12-ATG5 conjugate
+def: "The covalent attachment of the ubiquitin-like protein ATG12 to a lysine residue of ATG5, catalysed by ATG7 (E1-like) and ATG10 (E2-like), forming a conjugate required for autophagosome formation." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
 id: BIOGRID_MOD:0000024
 name: de-ISGylation
+def: "The removal of ISG15 from a target protein, catalysed by a deISGylating enzyme such as USP18." []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
