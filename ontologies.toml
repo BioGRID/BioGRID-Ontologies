@@ -1,0 +1,57 @@
+# Every ontology file in this repo and the ID prefix its terms use.
+# The validator fails on an .obo file that is not listed here, and on a
+# listed file that is missing. id_digits (default 7) is how many digits
+# follow the prefix in a term ID. The prefix must match the ontology's row in
+# ORCA's annotation.ontologies seed (biogrid-orca-database, 1.1.0/0024).
+
+[[ontology]]
+file = "BioGRIDChemicalActions.obo"
+prefix = "BIOGRID_CHEMACTION"
+name = "BioGRID Chemical Action Ontology"
+
+[[ontology]]
+file = "BioGRIDChemicalRelationships.obo"
+prefix = "BIOGRID_CHEMREL"
+name = "BioGRID Chemical Relationship Ontology"
+
+[[ontology]]
+file = "BioGRIDExperimentalSystems.obo"
+prefix = "BIOGRID_SYSTEM"
+name = "BioGRID Experimental System Ontology"
+
+[[ontology]]
+file = "BioGRIDParticipantTags.obo"
+prefix = "BIOGRID_PTAG"
+name = "BioGRID Participant Tag Ontology"
+
+[[ontology]]
+file = "BioGRIDPhenotypeTypes.obo"
+prefix = "BIOGRID_PTYPE"
+name = "BioGRID Phenotype Types Ontology"
+
+[[ontology]]
+file = "BioGRIDPostTranslationalModificationIdentities.obo"
+prefix = "BIOGRID_IDENT"
+name = "BioGRID Post-Translational Modification Identities Ontology"
+
+[[ontology]]
+file = "BioGRIDPostTranslationalModificationRelationships.obo"
+prefix = "BIOGRID_PTMREL"
+name = "BioGRID PTM Relationship Ontology"
+
+[[ontology]]
+file = "BioGRIDPostTranslationalModifications.obo"
+prefix = "BIOGRID_MOD"
+name = "BioGRID Post-Translational Modification Ontology"
+
+[[ontology]]
+file = "BioGRIDSources.obo"
+prefix = "BIOGRID_SOURCE"
+name = "BioGRID Sources Ontology"
+# Older than the 7-digit rule. Keep 6 digits: the IDs are already in use.
+id_digits = 6
+
+[[ontology]]
+file = "BioGRIDThroughput.obo"
+prefix = "BIOGRID_TP"
+name = "BioGRID Throughput Ontology"
