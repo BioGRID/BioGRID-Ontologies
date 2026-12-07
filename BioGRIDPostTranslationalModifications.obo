@@ -1,6 +1,6 @@
 format-version: 1.2
-data-version: 2.10
-date: 07:12:2026 05:56
+data-version: 2.11
+date: 07:12:2026 06:04
 saved-by: biogrid_team
 default-namespace: biogrid_ontologies
 synonymtypedef: abbreviation "Abbreviated Representation of the Term" EXACT
@@ -73,8 +73,9 @@ is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 [Term]
 id: BIOGRID_MOD:0000012
 name: Nedd(Rub1)ylation
-def: "The covalent attachment of the ubiquitin-like protein NEDD8, known as Rub1 in Saccharomyces cerevisiae, to a lysine residue of a target protein, most notably a cullin." []
-is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
+def: "OBSOLETE. The covalent attachment of the ubiquitin-like protein NEDD8, known as Rub1 in Saccharomyces cerevisiae, to a lysine residue of a target protein. The same modification as Neddylation, which replaces it." []
+is_obsolete: true
+replaced_by: BIOGRID_MOD:0000021
 
 [Term]
 id: BIOGRID_MOD:0000013
@@ -127,7 +128,8 @@ is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 [Term]
 id: BIOGRID_MOD:0000021
 name: Neddylation
-def: "The covalent attachment of the ubiquitin-like protein NEDD8 to a lysine residue of a target protein, most notably the cullin subunits of cullin-RING ubiquitin ligases." []
+def: "The covalent attachment of the ubiquitin-like protein NEDD8 to a lysine residue of a target protein, most notably the cullin subunits of cullin-RING ubiquitin ligases. In Saccharomyces cerevisiae NEDD8 is known as Rub1." []
+synonym: "Nedd(Rub1)ylation" EXACT []
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 
 [Term]
