@@ -1,6 +1,6 @@
 format-version: 1.2
-data-version: 2.9
-date: 07:12:2026 05:34
+data-version: 2.10
+date: 07:12:2026 05:43
 saved-by: biogrid_team
 default-namespace: biogrid_ontologies
 synonymtypedef: abbreviation "Abbreviated Representation of the Term" EXACT
@@ -123,7 +123,7 @@ is_a: BIOGRID_SYSTEM:0000004 ! In Vitro
 [Term]
 id: BIOGRID_SYSTEM:0000021
 name: Reconstituted Complex
-def: "An interaction is detected between purified proteins in vitro." [BIOGRID:Curators]
+def: "An interaction is inferred between proteins in vitro. This can include proteins in recombinant form or proteins isolated directly from cells with recombinant or purified bait. For example, GST pull-down assays where a GST-tagged protein is first isolated and then used to fish interactors from cell lysates are considered reconstituted complexes (e.g. PUBMED: 14657240, Fig. 4A or PUBMED: 14761940, Fig. 5). This can also include gel-shifts, surface plasmon resonance, isothermal titration calorimetry (ITC) and bio-layer interferometry (BLI) experiments. The bait-hit directionality may not be clear for 2 interacting proteins. In these cases the directionality is up to the discretion of the curator." [BIOGRID:Curators]
 is_a: BIOGRID_SYSTEM:0000004 ! In Vitro
 
 [Term]
@@ -220,3 +220,21 @@ id: BIOGRID_SYSTEM:0000037
 name: Proximity Label-MS
 def: "An interaction is inferred when a bait-enzyme fusion protein selectively modifies a vicinal protein with a diffusible reactive product, followed by affinity capture of the modified protein and identification by mass spectrometric methods." [BIOGRID:Curators]
 is_a: BIOGRID_SYSTEM:0000003 ! In Vivo
+
+[Term]
+id: BIOGRID_SYSTEM:0000038
+name: Cross-Linking-MS (XL-MS)
+def: "An interaction is detected between two proteins using chemically reactive or photo-activatable cross-linking reagents that covalently link amino acids in close proximity, followed by mass spectrometry analysis to identify the linked peptides (reviewed in PMID 37406423, 37104977). Experiments may be carried with live cells or cell lysates in which all proteins are expressed at endogenous levels (e.g. PMID 34349018, 35235311) or with recombinant proteins (e.g., PMID 28537071)." [BIOGRID:Curators]
+is_a: BIOGRID_SYSTEM:0000003 ! In Vivo
+
+[Term]
+id: BIOGRID_SYSTEM:0000039
+name: Surface Display
+def: "An interaction is inferred when a protein of interest is fused to a surface protein and assayed for interaction with another protein or ligand. The surface fusion is often expressed in yeast and termed yeast display (PUBMED: 39322662), but can also be expressed in bacteriophage and termed phage display (PUBMED: 10585717), or other microbes and termed bacterial surface display(PUBMED: 21146237). The displayed protein is then used to screen potential binding partners (such as antibodies, peptides, or other proteins). Binding can then be detected by the presence or cellular uptake (PUBMED: 39322662, figure 1c) of a fluorescent reporter. Ribosome display (PUBMED: 33514045) is also considered to be a type of surface display." [BIOGRID:Curators]
+is_a: BIOGRID_SYSTEM:0000003 ! In Vivo
+
+[Term]
+id: BIOGRID_SYSTEM:0000040
+name: Thermal Shift Assay
+def: "An interaction is demonstrated between a protein and a ligand by measuring the change in a protein's thermal stability upon ligand binding. This shift can be measured by nano-differential scanning fluorimetry (Nano-DSF) (e.g. PMID 36650907, figures 2 and 3), differential scanning calorimetry (DSC) (e.g. PMID 32828280, figure 1D) or other methods." [BIOGRID:Curators]
+is_a: BIOGRID_SYSTEM:0000004 ! In Vitro
