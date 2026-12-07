@@ -1,6 +1,6 @@
 format-version: 1.2
 data-version: 2.10
-date: 07:12:2026 05:54
+date: 07:12:2026 05:56
 saved-by: biogrid_team
 default-namespace: biogrid_ontologies
 synonymtypedef: abbreviation "Abbreviated Representation of the Term" EXACT
@@ -85,8 +85,8 @@ is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 [Term]
 id: BIOGRID_MOD:0000014
 name: No Modification
-def: "No post-translational modification is involved in, or recorded for, the curated interaction." []
-is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
+def: "OBSOLETE. Not a modification: legacy BioGRID used it as the default for interactions and complexes with no post-translational modification. Record no modification instead of this term." []
+is_obsolete: true
 
 [Term]
 id: BIOGRID_MOD:0000015
