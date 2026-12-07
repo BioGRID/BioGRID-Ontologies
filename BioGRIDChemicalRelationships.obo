@@ -1,6 +1,6 @@
 format-version: 1.2
-data-version: 2.8
-date: 07:12:2026 05:34
+data-version: 2.9
+date: 07:12:2026 05:39
 saved-by: biogrid_team
 default-namespace: biogrid_ontologies
 synonymtypedef: abbreviation "Abbreviated Representation of the Term" EXACT
@@ -18,4 +18,24 @@ is_a: BIOGRID_CHEMREL:0000001 ! Chemical Relationship
 [Term]
 id: BIOGRID_CHEMREL:0000003
 name: recruited E3 ligase
+is_a: BIOGRID_CHEMREL:0000001 ! Chemical Relationship
+
+[Term]
+id: BIOGRID_CHEMREL:0000004
+name: lysosome-targeting protein
+is_a: BIOGRID_CHEMREL:0000001 ! Chemical Relationship
+
+[Term]
+id: BIOGRID_CHEMREL:0000005
+name: autophagy-targeting protein
+is_a: BIOGRID_CHEMREL:0000001 ! Chemical Relationship
+
+[Term]
+id: BIOGRID_CHEMREL:0000006
+name: recruited deubiquitinase
+is_a: BIOGRID_CHEMREL:0000001 ! Chemical Relationship
+
+[Term]
+id: BIOGRID_CHEMREL:0000007
+name: recruited ribonuclease
 is_a: BIOGRID_CHEMREL:0000001 ! Chemical Relationship
