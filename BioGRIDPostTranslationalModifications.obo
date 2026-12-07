@@ -1,6 +1,6 @@
 format-version: 1.2
-data-version: 2.8
-date: 07:12:2026 05:34
+data-version: 2.9
+date: 07:12:2026 05:53
 saved-by: biogrid_team
 default-namespace: biogrid_ontologies
 synonymtypedef: abbreviation "Abbreviated Representation of the Term" EXACT
@@ -117,4 +117,9 @@ is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
 [Term]
 id: BIOGRID_MOD:0000023
 name: ATG12-ATG5 conjugate
+is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
+
+[Term]
+id: BIOGRID_MOD:0000024
+name: de-ISGylation
 is_a: BIOGRID_MOD:0000001 ! Post-Translational Modification
