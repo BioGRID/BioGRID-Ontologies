@@ -28,7 +28,7 @@ Other systems refer to terms by ID, so:
 5. **Add an ontology** by creating its `.obo` file with the same header lines as the others and a single root term, then listing it in `ontologies.toml`.
 6. **Validate before committing** (see below). CI runs the same check on every push and pull request.
 
-IDs are `<PREFIX>:<7 digits>`. `BIOGRID_SOURCE` uses 6 digits because its IDs were already in use when the rule was written; `ontologies.toml` records that.
+IDs are `<PREFIX>:<7 digits>`.
 
 ## Validating
 
@@ -39,4 +39,4 @@ make validate   # check every .obo file
 make check      # validate, lint and run the validator's tests
 ```
 
-The validator (`src/obo_validator/`) checks that each file is listed in `ontologies.toml` and parses as OBO 1.2, that the header is complete with a well-formed date, and that every term has a unique ID with the right prefix and digit count, a name not shared by another active term, and well-formed `def` and `synonym` lines. It also checks that every `is_a`, `relationship`, `replaced_by` and `consider` points at a term that exists, that `! name` comments match their target's name, that obsolete terms have no `is_a`, and that each file has a single root and no `is_a` cycles.
+The validator (`src/obo_validator/`) checks that each file is listed in `ontologies.toml` and parses as OBO 1.2, that the header is complete with a well-formed date, and that every term has a unique `<PREFIX>:<7 digits>` ID, a name not shared by another active term, and well-formed `def` and `synonym` lines. It also checks that every `is_a`, `relationship`, `replaced_by` and `consider` points at a term that exists, that `! name` comments match their target's name, that obsolete terms have no `is_a`, and that each file has a single root and no `is_a` cycles.

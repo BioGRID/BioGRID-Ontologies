@@ -6,6 +6,7 @@ from obo_validator.checks.base import Check
 from obo_validator.constants import (
     BOOLEAN_VALUES,
     DEF_PATTERN,
+    ID_DIGITS,
     KNOWN_STANZAS,
     KNOWN_TERM_TAGS,
     OBSOLETE_ONLY_TAGS,
@@ -21,7 +22,7 @@ from obo_validator.models import Issue, OboDocument, OntologyEntry, Stanza
 class TermCheck(Check):
     def run(self, document: OboDocument, entry: OntologyEntry) -> list[Issue]:
         issues: list[Issue] = []
-        id_pattern = re.compile(rf"^{re.escape(entry.prefix)}:\d{{{entry.id_digits}}}$")
+        id_pattern = re.compile(rf"^{re.escape(entry.prefix)}:\d{{{ID_DIGITS}}}$")
         synonym_types = self._declared_synonym_types(document)
 
         for stanza in document.stanzas:
@@ -62,7 +63,7 @@ class TermCheck(Check):
                 self.issue(
                     document,
                     id_clause.line,
-                    f"id {id_clause.value!r} is not {entry.prefix}:<{entry.id_digits} digits>",
+                    f"id {id_clause.value!r} is not {entry.prefix}:<{ID_DIGITS} digits>",
                 )
             )
 

@@ -1,6 +1,6 @@
 import pytest
 
-from tests.conftest import REGISTRY, ROOT_TERM, VALID_BODY, ValidateText, messages
+from tests.conftest import ROOT_TERM, VALID_BODY, ValidateText, messages
 
 
 def test_id_with_wrong_prefix(validate_text: ValidateText) -> None:
@@ -11,11 +11,6 @@ def test_id_with_wrong_prefix(validate_text: ValidateText) -> None:
 def test_id_with_wrong_digit_count(validate_text: ValidateText) -> None:
     body = VALID_BODY.replace("id: TEST:0000002", "id: TEST:000002")
     assert "id 'TEST:000002' is not TEST:<7 digits>" in messages(validate_text(body))
-
-
-def test_registry_can_set_digit_count(validate_text: ValidateText) -> None:
-    body = VALID_BODY.replace("TEST:0000001", "TEST:000001").replace("TEST:0000002", "TEST:000002")
-    assert validate_text(body, registry=REGISTRY + "id_digits = 6\n") == []
 
 
 @pytest.mark.parametrize("tag", ["id", "name"])

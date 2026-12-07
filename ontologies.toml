@@ -1,7 +1,6 @@
 # Every ontology file in this repo and the ID prefix its terms use.
 # The validator fails on an .obo file that is not listed here, and on a
-# listed file that is missing. id_digits (default 7) is how many digits
-# follow the prefix in a term ID. The prefix must match the ontology's row in
+# listed file that is missing. The prefix must match the ontology's row in
 # ORCA's annotation.ontologies seed (biogrid-orca-database, 1.1.0/0024).
 
 [[ontology]]
@@ -48,8 +47,6 @@ name = "BioGRID Post-Translational Modification Ontology"
 file = "BioGRIDSources.obo"
 prefix = "BIOGRID_SOURCE"
 name = "BioGRID Sources Ontology"
-# Older than the 7-digit rule. Keep 6 digits: the IDs are already in use.
-id_digits = 6
 
 [[ontology]]
 file = "BioGRIDThroughput.obo"

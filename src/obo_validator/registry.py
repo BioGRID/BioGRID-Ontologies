@@ -3,7 +3,6 @@
 import tomllib
 from pathlib import Path
 
-from obo_validator.constants import DEFAULT_ID_DIGITS
 from obo_validator.models import OntologyEntry
 
 
@@ -28,12 +27,7 @@ class Registry:
         for index, item in enumerate(data.get("ontology", []), start=1):
             try:
                 entries.append(
-                    OntologyEntry(
-                        file=item["file"],
-                        prefix=item["prefix"],
-                        name=item["name"],
-                        id_digits=item.get("id_digits", DEFAULT_ID_DIGITS),
-                    )
+                    OntologyEntry(file=item["file"], prefix=item["prefix"], name=item["name"])
                 )
             except KeyError as error:
                 raise RegistryError(f"{path}: ontology #{index} has no {error}") from error

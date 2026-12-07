@@ -8,7 +8,7 @@ ORCA downloads each file from `https://raw.githubusercontent.com/BioGRID/BioGRID
 
 ## Editing rules
 
-Follow the rules under "Editing the ontologies" in `README.md`: next unused ID, never reuse or delete (obsolete with `is_obsolete: true` and `replaced_by`/`consider`, no `is_a`), keep `! name` comments in step with names, and bump `data-version` and the UTC `date` (`dd:MM:yyyy HH:mm`, zero-padded) in every file you change. Don't change existing term IDs, including `BIOGRID_SOURCE`'s 6-digit ones.
+Follow the rules under "Editing the ontologies" in `README.md`: next unused ID, never reuse or delete (obsolete with `is_obsolete: true` and `replaced_by`/`consider`, no `is_a`), keep `! name` comments in step with names, and bump `data-version` and the UTC `date` (`dd:MM:yyyy HH:mm`, zero-padded) in every file you change. Never change an existing term ID.
 
 ## Validator
 
@@ -16,7 +16,7 @@ Python 3.15, uv, pytest and Ruff, the same stack as `biogrid-orca-cli`. Standard
 
 | Path | Purpose |
 | --- | --- |
-| `ontologies.toml` | Registry: every `.obo` file, its prefix, ORCA name and optional `id_digits` (default 7). |
+| `ontologies.toml` | Registry: every `.obo` file, its prefix and ORCA name. |
 | `src/obo_validator/parser.py` | Reads a file into an `OboDocument` (`models.py`), reporting unreadable lines. |
 | `src/obo_validator/checks/` | One `Check` class per concern: `header.py`, `terms.py` (each stanza alone), `references.py` (links between terms). Register a new check in `checks/__init__.py`. |
 | `src/obo_validator/constants.py` | Format rules: required and known tags, patterns for dates, `def`, `synonym`. |

@@ -4,9 +4,8 @@ import re
 
 FORMAT_VERSION = "1.2"
 
-# Term IDs are <PREFIX>:<digits>, e.g. BIOGRID_SYSTEM:0000001. An ontology that
-# predates this rule can set its own id_digits in ontologies.toml.
-DEFAULT_ID_DIGITS = 7
+# Term IDs are <PREFIX>:<7 digits>, e.g. BIOGRID_SYSTEM:0000001.
+ID_DIGITS = 7
 
 # OBO 1.2 header date: dd:MM:yyyy HH:mm, every field zero-padded.
 DATE_PATTERN = re.compile(r"^\d{2}:\d{2}:\d{4} \d{2}:\d{2}$")

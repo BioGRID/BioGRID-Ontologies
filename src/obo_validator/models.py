@@ -3,7 +3,7 @@
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from obo_validator.constants import DEFAULT_ID_DIGITS, STANZA_TERM
+from obo_validator.constants import STANZA_TERM
 
 
 @dataclass(frozen=True)
@@ -81,4 +81,3 @@ class OntologyEntry:
     file: str
     prefix: str
     name: str
-    id_digits: int = DEFAULT_ID_DIGITS

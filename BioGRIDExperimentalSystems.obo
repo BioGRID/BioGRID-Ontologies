@@ -1,6 +1,6 @@
 format-version: 1.2
-data-version: 2.7
-date: 19:12:2015 08:55
+data-version: 2.8
+date: 07:12:2026 05:33
 saved-by: biogrid_team
 auto-generated-by: BioGRID Tab2OBO 0.0.1a
 default-namespace: biogrid_ontologies
@@ -197,7 +197,8 @@ is_a: BIOGRID_SYSTEM:0000005 ! Genetic Interaction
 id: BIOGRID_SYSTEM:0000033
 name: Synthetic Growth Defect
 def: "A genetic interaction is inferred when mutations in separate genes, each of which alone causes a minimal phenotype, result in a significant growth defect under a given condition when combined in the same cell." [BIOGRID:Curators]
-is_a: BIOGRID_SYSTEM:0000005 ! Genetic Interaction
+is_obsolete: true
+replaced_by: BIOGRID_SYSTEM:0000029
 
 [Term]
 id: BIOGRID_SYSTEM:0000034
